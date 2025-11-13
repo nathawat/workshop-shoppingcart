@@ -1,0 +1,17 @@
+{
+  "name": "workshop-shoppingcart",
+  "version": "1.0.0",
+  "description": "A shopping cart implementation with comprehensive unit tests",
+  "main": "src/ShoppingCart.js",
+  "scripts": {
+    "test": "jest",
+    "test:watch": "jest --watch",
+    "test:coverage": "jest --coverage"
+  },
+  "keywords": ["shopping-cart", "ecommerce", "workshop"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
